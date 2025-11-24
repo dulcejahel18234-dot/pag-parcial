@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="contacto.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        emailjs.init({
+            publicKey: "slmaonMdnZc-QJAoP"
+        });
+    </script>
+
+</head>
+
+<body>
+
+    <header class="ada-header">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThPOaiXNwWqahLceZz_SAVc85DXiGfBJUX4Q&s"
+                alt="Logo Adanies Diaz">
+            <p>ㅤ ㅤ-- IETD SAN JOSE.ㅤ ㅤㅤ</p>
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <nav class="ada-nav">
+
+            <a href="index.html">Inicio</a>
+            <a href="funciones.html">Funciones del sistema</a>
+            <a href="acceso.html">Accesos y roles</a>
+        </nav>
+    </header>
+    </header>
+
+    <div class="contenedor">
+        <section class="formulario">
+            <div class="form">
+                <h1>IETD SAN JOSE</h1>
+                <h4>Cada estudiante cuenta, cada necesidad importa. </h4>
+                <form id="contactForm">
+                    <div class="inputs">
+                        <div class="fle">
+                            <h4>Nombre:</h4>
+                            <input type="text" name="Nombre" placeholder="Nombre" required>
+                            <h4>Apellido:</h4>
+                            <input type="text" name="Apellido" placeholder="Apellido" required>
+                            <h4>Género:</h4>
+                            <select name="genero">
+                                <option>Género</option>
+                                <option value="Masculino">Masculino</option>
+                                <option value="Femenino">Femenino</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="fle">
+                            <h4>Teléfono:</h4>
+                            <input type="text" name="Telefono" placeholder="Teléfono" required>
+                            <h4>Correo:</h4>
+                            <input type="email" name="Correo" placeholder="Correo" required>
+                            <h4>Peticion:</h4>
+                            <input type="text" name="Propuesta" placeholder="Peticion" required>
+                        </div>
+
+                    </div>
+                    <div>
+                        <button class="enviar" type="button" onclick="enviarCorreo()">Enviar</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="maps">
+            <div class="mapa">
+                <h1>¿ Donde estamos ubicados ?</h1>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1234.5824004791282!2d-74.71947607808654!3d10.768786675504257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef5c58f0f4a5a63%3A0xfe5a4394a491523d!2sInstituto%20San%20Jose!5e0!3m2!1ses!2sco!4v1763924067677!5m2!1ses!2sco"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="video">
+                <h1>Conocenos</h1>
+                <iframe width="600" height="500" src="https://www.youtube.com/embed/bfHtEr0qyFA?si=IdYhcr2hTbudBqtP"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </div>
+    <footer class="footer">
+        <p>© 2025 PAE. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

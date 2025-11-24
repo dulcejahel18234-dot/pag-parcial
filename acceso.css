@@ -1,0 +1,31 @@
+.tercera{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 90px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.inicio{
+    width: 700px;
+}
+.lista{
+    text-align: start;
+    margin-bottom: 70px;
+    margin-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+li {
+    list-style: none;
+    padding: 5px;
+    margin-bottom: 10px;  
+    border-bottom: 1px solid rgb(32, 32, 32);
+  }
+  
+  li::before {
+    content: "✔";
+    margin-right: 8px;
+  }
